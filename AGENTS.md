@@ -116,6 +116,16 @@ node tests/header.test.mjs
 
 The smoke test runs `app.js` in a sandboxed VM with a stub DOM and checks that (1) every static link token in the template file also appears in the generated header, (2) dynamic fields interpolate correctly, and (3) the preview converter handles core BGG tags. It also runs in the GitHub Actions deploy workflow before the Pages upload.
 
+## Design standard
+
+Adopted the Gonzhome PnP Design Standard on 2026-12-14 (full adoption; reference
+implementation: `card_extractor`). Canonical token block in `styles.css`, opaque
+surfaces, flat denim-blue fills, compact intro band, mono readouts, and the
+accessibility baseline (skip link, aria-live progress, labeled help icons,
+forced-colors fallback). Portfolio-root `DESIGN-STANDARD.md` is canonical. The
+stylesheet link is versioned (`styles.css?v=YYYYMMDD`) — bump the version
+whenever tokens or markup structure change together.
+
 ## Registry & provenance rule (portfolio-wide)
 
 Personal project — completely separate from Apple work.

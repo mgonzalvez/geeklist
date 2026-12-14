@@ -269,6 +269,11 @@ document.addEventListener("DOMContentLoaded", () => {
     const footerYear = document.getElementById("footerYear");
     if (footerYear) footerYear.textContent = new Date().getFullYear();
 
+    // CSS ::after tooltips are invisible to screen readers; mirror them onto the icon.
+    document.querySelectorAll(".help-icon").forEach((icon) => {
+        icon.setAttribute("aria-label", icon.dataset.tooltip || "More information");
+    });
+
     // Theme toggle
     const themeToggle = document.getElementById("themeToggle");
     const themeColorMeta = document.getElementById("themeColorMeta");
@@ -372,7 +377,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         const valid = missing.length === 0 && badIds.length === 0;
         formProgressCount.textContent = `${completed} of ${fields.length}`;
-        formProgressBar.style.width = `${(completed / fields.length) * 100}%`;
+        formProgressBar.style.transform = `scaleX(${completed / fields.length})`;
 
         if (!valid && showErrors) {
             const messages = [];

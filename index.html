@@ -25,9 +25,10 @@
         })();
     </script>
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=20261214">
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="app-header">
         <div class="header-inner">
             <a class="brand" href="#generator" aria-label="PnP Crafting Geeklist Generator home">
@@ -86,27 +87,10 @@
         </div>
     </header>
 
-    <main class="app-main">
-        <section class="welcome-card" aria-labelledby="welcomeTitle">
-            <div class="welcome-copy">
-                <span class="eyebrow">Craft · share · inspire</span>
-                <h1 id="welcomeTitle">Build this month’s crafting Geeklist in minutes.</h1>
-                <p>Turn a few monthly details into polished, ready-to-paste BoardGameGeek code—without hunting through the template.</p>
-            </div>
-            <div class="summary-grid" aria-label="Tool summary">
-                <div class="summary-item">
-                    <span class="stat">Format</span>
-                    <strong class="stat-value">BGG-ready code</strong>
-                </div>
-                <div class="summary-item">
-                    <span class="stat">Workflow</span>
-                    <strong class="stat-value">Seven quick details</strong>
-                </div>
-                <div class="summary-item">
-                    <span class="stat">Community</span>
-                    <strong class="stat-value">2027 host lineup · <a href="#guest-hosts">volunteer now</a></strong>
-                </div>
-            </div>
+    <main class="app-main" id="main-content">
+        <section class="intro-band" aria-labelledby="welcomeTitle">
+            <h1 id="welcomeTitle">Build this month’s crafting Geeklist in minutes.</h1>
+            <p>Turn a few monthly details into ready-to-paste BoardGameGeek code — no template hunting.</p>
         </section>
 
         <nav class="page-nav" aria-label="Page sections">
@@ -130,7 +114,6 @@
 
         <section id="generator" class="page-section" aria-labelledby="generatorTitle">
             <div class="section-intro">
-                <span class="eyebrow">Header generator</span>
                 <h2 id="generatorTitle">Everything the monthly header needs</h2>
                 <p>Complete all seven fields, preview the result, then copy or download the final BGG code.</p>
             </div>
@@ -254,8 +237,8 @@
 
                 <aside class="generator-aside" aria-label="Generator help">
                     <section class="card readiness-card">
-                        <span class="eyebrow">Header readiness</span>
-                        <div class="readiness-score">
+                        <h3>Header readiness</h3>
+                        <div class="readiness-score" role="status" aria-live="polite">
                             <strong id="formProgressCount">0 of 7</strong>
                             <span>details complete</span>
                         </div>
@@ -293,18 +276,18 @@
                         </div>
                     </div>
                     <div class="output-tabs" role="tablist" aria-label="Output view">
-                        <button class="tab-btn active" data-tab="raw" role="tab" aria-selected="true">Raw code</button>
-                        <button class="tab-btn" data-tab="formatted" role="tab" aria-selected="false">Preview</button>
+                        <button class="tab-btn active" type="button" data-tab="raw" role="tab" aria-selected="true">Raw code</button>
+                        <button class="tab-btn" type="button" data-tab="formatted" role="tab" aria-selected="false">Preview</button>
                     </div>
                 </div>
                 <div id="rawOutput" class="output-box" role="tabpanel"></div>
                 <div id="formattedOutput" class="output-box formatted-output hidden" role="tabpanel"></div>
                 <div class="output-actions">
-                    <button id="copyBtn" class="btn btn-primary">
+                    <button id="copyBtn" type="button" class="btn btn-primary">
                         <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="6" y="6" width="10" height="11" rx="2"></rect><path d="M13 6V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h1"></path></svg>
                         <span id="copyBtnLabel">Copy code</span>
                     </button>
-                    <button id="downloadBtn" class="btn btn-secondary">
+                    <button id="downloadBtn" type="button" class="btn btn-secondary">
                         <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M3 16h14"></path></svg>
                         Download .txt
                     </button>
@@ -315,7 +298,6 @@
 
         <section id="instructions" class="page-section" aria-labelledby="instructionsTitle">
             <div class="section-intro">
-                <span class="eyebrow">Publishing guide</span>
                 <h2 id="instructionsTitle">From generated header to live Geeklist</h2>
                 <p>Eight small steps for guest hosts, updated May 2026 by <a href="#guest-hosts">@DrHenryArmitage</a>.</p>
             </div>
@@ -399,7 +381,6 @@
         <section id="guest-hosts" class="page-section" aria-labelledby="guestHostsTitle">
             <div class="section-intro section-intro-split">
                 <div>
-                    <span class="eyebrow">Community roster</span>
                     <h2 id="guestHostsTitle">2027 guest hosts lineup</h2>
                     <p>Meet the crafters guiding each month’s theme.</p>
                 </div>
