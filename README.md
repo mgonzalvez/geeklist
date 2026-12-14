@@ -61,7 +61,7 @@ The following sections are generated from static content synchronized with the t
 ## Tech Stack
 
 - Vanilla HTML, CSS, JavaScript — no dependencies
-- Shared PnP visual system with frosted surfaces and blue-violet accents
+- Gonzhome PnP Design Standard (adopted 2026-12-14): opaque denim-blue surfaces, flat fills, system fonts — see portfolio-root `DESIGN-STANDARD.md`
 - Fully responsive (mobile-friendly)
 - Client-side only — no server required
 

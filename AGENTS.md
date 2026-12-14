@@ -42,7 +42,7 @@ pnp_geeklist/
 - `renderOutput(data)` — Displays raw code and formatted preview
 - `formatForPreview(bggCode)` — Converts BGG tags to HTML for preview
 - `validateForm()` — Checks all fields, enables/disables export button
-- `renderGuestHosts()` — Renders the 2026 host roster with status badges
+- `renderGuestHosts()` — Renders the guest host roster (2027 slate + 2026 wrap-up) with status badges
 
 ## Guest Host Data
 
